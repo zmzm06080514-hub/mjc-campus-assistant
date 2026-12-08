@@ -1,5 +1,17 @@
 [
   {
+    "id": "BD0050390103",
+    "title": "[혁신]2026학년도 2학기 학생자원봉사활동체험수기 공모전 입상자 발표 안내",
+    "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390103",
+    "author": "선교지원팀",
+    "date": "2026-12-07",
+    "views": 53,
+    "images": [
+      "https://www.mjc.ac.kr/bbs/file/getImage.do?bbs_mst_idx=BM0000000026&data_idx=BD0050390103&attach_idx=BF0050227714"
+    ],
+    "crawledAt": "2026-12-08T09:25:24.414Z"
+  },
+  {
     "id": "BD0050390101",
     "title": "한국어교육센터 한국어 강사 모집 공고",
     "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390101",
@@ -572,17 +584,5 @@
       "https://mjcms.mjc.ac.kr/crosseditor/binary/images/000273/20260902095144764_1T9AIAUQ.jpg"
     ],
     "crawledAt": "2026-09-02T02:25:14.792Z"
-  },
-  {
-    "id": "BD0050390051",
-    "title": "[혁신] 2026학년도 2학기 \"같이성장 집단코칭\" 프로그램 운영 안내",
-    "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390051",
-    "author": "AI융합진로지원센터",
-    "date": "2026-09-01",
-    "views": 66,
-    "images": [
-      "https://mjcms.mjc.ac.kr/crosseditor/binary/images/000273/20260901134526392_UGW93PU2.png"
-    ],
-    "crawledAt": "2026-09-02T02:25:16.019Z"
   }
 ]
