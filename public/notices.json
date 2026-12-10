@@ -1,5 +1,15 @@
 [
   {
+    "id": "BD0050390105",
+    "title": "2026학년도 동계방학기간 중 구내식당 운영 안내",
+    "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390105",
+    "author": "구매시설팀",
+    "date": "2026-12-10",
+    "views": 47,
+    "images": [],
+    "crawledAt": "2026-12-10T12:31:52.915Z"
+  },
+  {
     "id": "BD0050390103",
     "title": "[혁신]2026학년도 2학기 학생자원봉사활동체험수기 공모전 입상자 발표 안내",
     "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390103",
@@ -572,17 +582,5 @@
       "https://mjcms.mjc.ac.kr/crosseditor/binary/images/000273/20260901141319839_TSKXZZTB.png"
     ],
     "crawledAt": "2026-09-02T02:25:13.781Z"
-  },
-  {
-    "id": "BD0050390054",
-    "title": "[혁신] 2026학년도 창업캠프 참여자 모집",
-    "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390054",
-    "author": "취ㆍ창업팀",
-    "date": "2026-09-02",
-    "views": 16,
-    "images": [
-      "https://mjcms.mjc.ac.kr/crosseditor/binary/images/000273/20260902095144764_1T9AIAUQ.jpg"
-    ],
-    "crawledAt": "2026-09-02T02:25:14.792Z"
   }
 ]
