@@ -1,5 +1,30 @@
 [
   {
+    "id": "BD0050390053",
+    "title": "[혁신]2026학년도 2학기 1:1 진로코칭 운영 안내",
+    "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390053",
+    "author": "AI융합진로지원센터",
+    "date": "2026-09-01",
+    "views": 699,
+    "images": [
+      "https://mjcms.mjc.ac.kr/crosseditor/binary/images/000273/20260901140709394_I1KUG0VS.jpg"
+    ],
+    "crawledAt": "2026-12-12T13:19:43.011Z"
+  },
+  {
+    "id": "BD0050390052",
+    "title": "[혁신] 2026학년도 2학기 진단검사 및 상담 안내",
+    "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390052",
+    "author": "AI융합진로지원센터",
+    "date": "2026-09-01",
+    "views": 731,
+    "images": [
+      "https://mjcms.mjc.ac.kr/crosseditor/binary/images/000273/20260901141314556_LJ61VI0I.png",
+      "https://mjcms.mjc.ac.kr/crosseditor/binary/images/000273/20260901141319839_TSKXZZTB.png"
+    ],
+    "crawledAt": "2026-12-12T13:19:45.196Z"
+  },
+  {
     "id": "BD0050390107",
     "title": "[교원초빙] 2027. 3. 1.자 명지전문대학 비전임교원(겸임ㆍ초빙) 공개채용 공고",
     "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390107",
@@ -560,29 +585,5 @@
       "https://mjcms.mjc.ac.kr/crosseditor/binary/images/000274/20260907135425503_MGBK5OJQ.png"
     ],
     "crawledAt": "2026-09-08T02:34:55.831Z"
-  },
-  {
-    "id": "BD0050390059",
-    "title": "[혁신] 2026학년도 2학기 명지튜터링 실시 안내",
-    "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390059",
-    "author": "교수학습팀",
-    "date": "2026-09-08",
-    "views": 23,
-    "images": [
-      "https://mjcms.mjc.ac.kr/crosseditor/binary/images/000274/20260908093205343_C97NDV0O.jpg"
-    ],
-    "crawledAt": "2026-09-08T02:34:56.553Z"
-  },
-  {
-    "id": "BD0050390056",
-    "title": "[혁신] 2026학년도 글로벌 스킬업 동아리 실시 안내",
-    "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390056",
-    "author": "글로벌교육팀",
-    "date": "2026-09-07",
-    "views": 24,
-    "images": [
-      "https://mjcms.mjc.ac.kr/crosseditor/binary/images/000274/20260907095312515_C7AJ90GS.jpg"
-    ],
-    "crawledAt": "2026-09-07T02:22:20.089Z"
   }
 ]
