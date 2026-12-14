@@ -1,5 +1,17 @@
 [
   {
+    "id": "BD0050390108",
+    "title": "[직원채용] 명지전문대학 산학협력단 계약직원(기업지원팀) 채용 공고",
+    "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390108",
+    "author": "산학협력팀",
+    "date": "2026-12-14",
+    "views": 65,
+    "images": [
+      "https://www.mjc.ac.kr/bbs/file/getImage.do?bbs_mst_idx=BM0000000026&data_idx=BD0050390108&attach_idx=BF0050227723"
+    ],
+    "crawledAt": "2026-12-14T11:58:24.028Z"
+  },
+  {
     "id": "BD0050390053",
     "title": "[혁신]2026학년도 2학기 1:1 진로코칭 운영 안내",
     "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390053",
@@ -573,17 +585,5 @@
       "https://mjcms.mjc.ac.kr/crosseditor/binary/images/000274/20260907140104977_S88V4MRZ.png"
     ],
     "crawledAt": "2026-09-08T02:34:53.626Z"
-  },
-  {
-    "id": "BD0050390057",
-    "title": "2026학년도 교육수요자 만족도 설문조사 안내(AI·IR센터)",
-    "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390057",
-    "author": "AI·IR센터",
-    "date": "2026-09-07",
-    "views": 42,
-    "images": [
-      "https://mjcms.mjc.ac.kr/crosseditor/binary/images/000274/20260907135425503_MGBK5OJQ.png"
-    ],
-    "crawledAt": "2026-09-08T02:34:55.831Z"
   }
 ]
