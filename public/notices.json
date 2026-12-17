@@ -1,5 +1,19 @@
 [
   {
+    "id": "BD0050390111",
+    "title": "[전임교원 교수초빙] 2027.03.01.자 전임교원 교수초빙",
+    "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390111",
+    "author": "교무처",
+    "date": "2026-12-17",
+    "views": 6,
+    "images": [
+      "https://www.mjc.ac.kr/utl/web/imageSrc.do?path=20261217&physical=A8F81BDBCB2A48E3A160D9DC729755DF.jpg&contentType=image/jpeg",
+      "https://www.mjc.ac.kr/utl/web/imageSrc.do?path=20261217&physical=6C0CD746E79F4CD283C02C4464CDEFA3.jpg&contentType=image/jpeg",
+      "https://www.mjc.ac.kr/utl/web/imageSrc.do?path=20261217&physical=0F6201E0A12D4589BBE6FC9D7EDB8C47.jpg&contentType=image/jpeg"
+    ],
+    "crawledAt": "2026-12-17T04:16:53.439Z"
+  },
+  {
     "id": "BD0050390058",
     "title": "2026학년도 2학기 비교과프로그램 및 MJC역량마일리지 장학제도 안내(AI·IR센터)",
     "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390058",
@@ -573,17 +587,5 @@
       "https://mjcms.mjc.ac.kr/crosseditor/binary/images/000275/20260914143801824_4FXSOYPB.png"
     ],
     "crawledAt": "2026-09-15T02:56:22.560Z"
-  },
-  {
-    "id": "BD0050390062",
-    "title": "[혁신] 2026학년도 2학기 제1차 학습컨설팅 실시 안내",
-    "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390062",
-    "author": "교수학습팀",
-    "date": "2026-09-12",
-    "views": 18,
-    "images": [
-      "https://mjcms.mjc.ac.kr/crosseditor/binary/images/000275/20260912183136240_Z2L4ZU58.jpg"
-    ],
-    "crawledAt": "2026-09-13T02:38:27.520Z"
   }
 ]
