@@ -1,5 +1,15 @@
 [
   {
+    "id": "BD0050390112",
+    "title": "화재 예방 안전수칙 준수안내",
+    "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390112",
+    "author": "구매시설팀",
+    "date": "2026-12-18",
+    "views": 53,
+    "images": [],
+    "crawledAt": "2026-12-19T03:32:07.070Z"
+  },
+  {
     "id": "BD0050390111",
     "title": "[전임교원 교수초빙] 2027.03.01.자 전임교원 교수초빙",
     "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390111",
@@ -575,17 +585,5 @@
       "https://mjcms.mjc.ac.kr/crosseditor/binary/images/000276/20260915203812474_ISGPMCRH.jpg"
     ],
     "crawledAt": "2026-09-16T02:52:01.905Z"
-  },
-  {
-    "id": "BD0050390063",
-    "title": "[혁신] 2026학년도 사업자 창업 특강 안내",
-    "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390063",
-    "author": "취ㆍ창업팀",
-    "date": "2026-09-14",
-    "views": 56,
-    "images": [
-      "https://mjcms.mjc.ac.kr/crosseditor/binary/images/000275/20260914143801824_4FXSOYPB.png"
-    ],
-    "crawledAt": "2026-09-15T02:56:22.560Z"
   }
 ]
