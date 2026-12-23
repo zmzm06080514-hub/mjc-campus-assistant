@@ -1,5 +1,19 @@
 [
   {
+    "id": "BD0050390113",
+    "title": "2026학년도 캡스톤디자인 경진대회 수상 안내",
+    "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390113",
+    "author": "산학협력팀",
+    "date": "2026-12-23",
+    "views": 37,
+    "images": [
+      "https://www.mjc.ac.kr/utl/web/imageSrc.do?path=20261223&physical=DAA7100E7A3841FA8FA144E6694DAB9B.png&contentType=image/png",
+      "https://www.mjc.ac.kr/utl/web/imageSrc.do?path=20261223&physical=7997EC8B74064B1CA0D46449417C91AA.png&contentType=image/png",
+      "https://www.mjc.ac.kr/utl/web/imageSrc.do?path=20261223&physical=BE420BEBEA874B09BEA1968F6411AEF2.png&contentType=image/png"
+    ],
+    "crawledAt": "2026-12-23T04:26:45.801Z"
+  },
+  {
     "id": "BD0050390112",
     "title": "화재 예방 안전수칙 준수안내",
     "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390112",
@@ -573,17 +587,5 @@
       "https://mjcms.mjc.ac.kr/crosseditor/binary/images/000276/20260917104612884_CG1PN397.png"
     ],
     "crawledAt": "2026-09-17T02:56:12.885Z"
-  },
-  {
-    "id": "BD0050390064",
-    "title": "[혁신] 2026학년도 2학기 Learning C.R.E.W (실시간 특강) 안내",
-    "url": "https://www.mjc.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000000026&menu_idx=66&data_idx=BD0050390064",
-    "author": "교수학습팀",
-    "date": "2026-09-15",
-    "views": 33,
-    "images": [
-      "https://mjcms.mjc.ac.kr/crosseditor/binary/images/000276/20260915203812474_ISGPMCRH.jpg"
-    ],
-    "crawledAt": "2026-09-16T02:52:01.905Z"
   }
 ]
